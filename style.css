@@ -1,0 +1,34 @@
+html{
+    color: white;
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  
+}
+body{
+    background-image: url("https://img.magnific.com/free-photo/dark-grunge-texture-background-with-scratches-stains_1048-18915.jpg?semt=ais_hybrid&w=740&q=80");
+}
+h1{
+    font-size: 320%;
+    text-align: center;
+    
+}
+#set{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    
+}
+label{
+    font-size: 150%;
+}
+button{
+    display: block;
+    padding: 10px 20px;
+    margin-left: 690px;
+    cursor: pointer;
+    font-size: 150%;
+}
+input{
+    padding: 10px;
+    font-size: 120%;
+}
