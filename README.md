@@ -1,4 +1,4 @@
-This is a fully functinal Random Number generator 
+This is a fully functional Random Number generator 
 
 Tools used:
 HTML CSS JS
